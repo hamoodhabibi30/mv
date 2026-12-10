@@ -1,0 +1,11 @@
+{
+  "name": "moviebox-test",
+  "version": "1.0.0",
+  "main": "test.js",
+  "scripts": {
+    "start": "node test.js"
+  },
+  "dependencies": {
+    "crypto-js": "^4.2.0"
+  }
+}
