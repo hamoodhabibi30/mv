@@ -1,10 +1,7 @@
 {
-  "name": "moviebox-test",
+  "name": "moviebox-vercel-test",
   "version": "1.0.0",
-  "main": "test.js",
-  "scripts": {
-    "start": "node test.js"
-  },
+  "type": "module",
   "dependencies": {
     "crypto-js": "^4.2.0"
   }
